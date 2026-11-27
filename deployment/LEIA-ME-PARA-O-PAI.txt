@@ -1,0 +1,41 @@
+BIEGAI OSNILDO - CONTROLE DE FRETES
+Versao 1.1.0
+
+COMO USAR PELA PRIMEIRA VEZ
+
+1. Extraia todo o conteudo do ZIP para uma pasta.
+2. Nao mova somente o arquivo EXE. Mantenha todos os arquivos e pastas juntos.
+3. Abra BiegaiOsnildoApp.exe.
+4. Na primeira abertura, os fretes iniciais serao carregados automaticamente.
+5. Os novos cadastros ficam salvos no computador, mesmo depois de fechar o aplicativo.
+
+COMO DAR BAIXA (CARGA ENTREGUE)
+
+1. Clique no frete na lista (os mais recentes ficam no topo).
+2. Clique no botao verde "Dar baixa" (ou aperte Ctrl+B).
+3. Confira a data da entrega (ja vem com a data de hoje) e aperte Enter.
+
+Varios de uma vez: segure Ctrl e clique em cada frete, depois "Dar baixa".
+Deu baixa errado? Clique com o botao direito no frete e escolha
+"Voltar para Em transito".
+
+Dica: digite o CTE na busca e aperte Enter. O frete ja fica selecionado,
+e so apertar Ctrl+B e Enter.
+
+SE O WINDOWS MOSTRAR UMA PROTECAO
+
+Como este e um aplicativo particular e ainda nao possui assinatura digital, o Windows pode mostrar uma tela de protecao.
+Clique em "Mais informacoes" e depois em "Executar assim mesmo".
+
+BACKUP
+
+Feche o aplicativo antes de copiar o banco.
+Pressione Windows + R, digite %LOCALAPPDATA% e procure por biegai_osnildo.sqlite.
+Copie a pasta BiegaiOsnildo inteira para um local seguro.
+
+IMPORTANTE
+
+- Nao abra nem altere o arquivo SQLite manualmente.
+- Use os botoes Editar e Excluir dentro do aplicativo.
+- O indicador "Pago aos motoristas" e o total dos pagamentos em reais.
+- O aplicativo funciona sem internet.

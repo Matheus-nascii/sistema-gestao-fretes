@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file alias="data/biegai_osnildo.csv">@BIEGAI_SEED_CSV@</file>
+        <file alias="styles/app.qss">@CMAKE_CURRENT_SOURCE_DIR@/resources/styles/app.qss</file>
+    </qresource>
+</RCC>

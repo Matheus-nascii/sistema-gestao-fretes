@@ -1,0 +1,10 @@
+/build*/
+/.qt/
+/.qtc_clangd/
+*.user
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Dados reais dos fretes: ficam só no computador
+/data/biegai_osnildo.csv
